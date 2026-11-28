@@ -444,7 +444,7 @@
             "url": "{{base_url}}/api/events",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"title\": \"Door test\",\n  \"venue_address\": \"The British University in Egypt, El Sherouk City, Cairo\",\n  \"start_time\": \"{{start_time}}\",\n  \"end_time\": \"{{end_time}}\",\n  \"rsvp_deadline\": \"{{rsvp_deadline}}\",\n  \"capacity\": 10,\n  \"invite_limit\": 20\n}",
+              "raw": "{\n  \"title\": \"Door test\",\n  \"venue_address\": \"Tahrir Square, Cairo, Egypt\",\n  \"start_time\": \"{{start_time}}\",\n  \"end_time\": \"{{end_time}}\",\n  \"rsvp_deadline\": \"{{rsvp_deadline}}\",\n  \"capacity\": 10,\n  \"invite_limit\": 20\n}",
               "options": {
                 "raw": {
                   "language": "json"

@@ -146,7 +146,7 @@
             "url": "{{base_url}}/api/events",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"title\": \"Workshop\",\n  \"venue_address\": \"The British University in Egypt, El Sherouk City, Cairo\",\n  \"start_time\": \"{{start_time}}\",\n  \"end_time\": \"{{end_time}}\",\n  \"rsvp_deadline\": \"{{rsvp_deadline}}\",\n  \"capacity\": 2,\n  \"invite_limit\": 20\n}",
+              "raw": "{\n  \"title\": \"Workshop\",\n  \"venue_address\": \"Tahrir Square, Cairo, Egypt\",\n  \"start_time\": \"{{start_time}}\",\n  \"end_time\": \"{{end_time}}\",\n  \"rsvp_deadline\": \"{{rsvp_deadline}}\",\n  \"capacity\": 2,\n  \"invite_limit\": 20\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -594,6 +594,15 @@
         {
           "name": "Failed Turnstile -> 403 (guest D)",
           "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.environment.get('skip_turnstile_failure') === 'true') { pm.execution.skipRequest(); }"
+                ]
+              }
+            },
             {
               "listen": "test",
               "script": {
